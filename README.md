@@ -1,4 +1,4 @@
-# tasklite-net
+# TaskLite
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tasklite-net is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tasklite.net/
+TaskLite is a business operations platform that integrates project management, CRM, HR, approvals, and AI tools into a single system. It offers a free‑forever tier and aims to simplify workflows for organizations of any size, providing customizable automation and seamless integration with existing tools.
+
+**Areas:** Business · Operations · CRM · ProjectManagement · AI
+
+## TaskLite on APIs.io
+
+Everything profiled for TaskLite is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tasklite-net/](https://apis.io/providers/tasklite-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TaskLite API](https://apis.io/apis/tasklite-net/tasklite-api/) — TaskLite provides a REST API documented at https://tasklite.net/docs
+- [TaskLite API](https://apis.io/apis/tasklite-net/tasklite-net-api/) — TaskLite API as documented publicly: 39 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetAppsAppApiOrdersResponse](https://apis.io/schemas/tasklite-net/tasklite-net-get-apps-app-api-orders-response/)
+- [PostAppsGymApiSetsBatchRequest](https://apis.io/schemas/tasklite-net/tasklite-net-post-apps-gym-api-sets-batch-request/)
+- [PostAppsPortalApiBookingsRequest](https://apis.io/schemas/tasklite-net/tasklite-net-post-apps-portal-api-bookings-request/)
+- [PostAppsWebsiteApiLeadsRequest](https://apis.io/schemas/tasklite-net/tasklite-net-post-apps-website-api-leads-request/)
+- [PostAuthGoogleExternalRequest](https://apis.io/schemas/tasklite-net/tasklite-net-post-auth-google-external-request/)
+- [PostAuthRegisterExternalRequest](https://apis.io/schemas/tasklite-net/tasklite-net-post-auth-register-external-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tasklite Net Context](https://apis.io/jsonld/tasklite-net/tasklite-net-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TaskLite API Rules](https://apis.io/rules/tasklite-net/tasklite-net-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TaskLite Authentication](https://apis.io/security/tasklite-net/tasklite-net-authentication/)
+- [TaskLite Domain Security](https://apis.io/security/tasklite-net/tasklite-net-domain-security/)
+- [TaskLite Vulnerability Disclosure](https://apis.io/security/tasklite-net/tasklite-net-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TaskLite Plans Pricing](https://apis.io/plans/tasklite-net/tasklite-net-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tasklite.net/)
+- [Documentation](https://tasklite.net/docs)
+- [Getting started](https://tasklite.net/docs/guides/connector-from-cursor-codex-desktop)
+- [Pricing](https://tasklite.net/pricing)
+- [Changelog](https://github.com/shimon-ks/tasklite-mcp/releases)
+- [Blog](https://tasklite.net/he/blog)
+- [Security](https://tasklite.net/security)
+- [Terms of service](https://tasklite.net/terms)
+- [Privacy policy](https://tasklite.net/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.8** — strong · rubric 0.27.0 · scored 2026-11-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 53.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 60.0 |
+
+**Agent readiness 40.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tasklite-net/](https://apis.io/providers/tasklite-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TaskLite: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tasklite-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
